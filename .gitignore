@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+*.pyc
+_test_write
+test_visibility.txt
